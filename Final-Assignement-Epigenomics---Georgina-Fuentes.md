@@ -37,7 +37,7 @@ mkdir analyses
 cd analyses
 mkdir data
 mkdir data/bigBed.files data/bigWig.files
-ls # check that everything has been created
+ls
 ```
 
 ***
@@ -91,21 +91,35 @@ ls
 
 ``` 
 
-### 3.1.2. Number of genes for SIGMOID COLON: **14273**
+### 3.1.2. Number of genes for SIGMOID COLON: 
+
+`Result: 14273`
+ 
 ``` javascript
 wc -l genes.with.peaks.sigmoid_colon.ATAC.txt		
-``` 
 
-### 3.1.3. Number of genes for STOMACH:      **14448**
-``` javascript
-wc -l genes.with.peaks.stomach.ATAC.txt
 ```
 
-### 3.1.4. Number of genes marked in both:   **13436** 
+
+
+### 3.1.3. Number of genes for STOMACH:   
+   
+`Result: 14448`
+
+``` javascript
+wc -l genes.with.peaks.stomach.ATAC.txt
+
+```
+
+### 3.1.4. Number of genes marked in both:   
+
+`Result: 13436`
+
 ``` javascript
 ./bin/selectRows.sh analyses/genes.with.peaks.stomach.ATAC.txt analyses/genes.with.peaks.sigmoid_colon.ATAC.txt |  cut -d "." -f1 > analyses/genes.marked.both.tissues.ATAC.txt
 
 wc -l genes.marked.both.tissues.ATAC.txt
+
 ``` 
 							
 ## 3.2. The number of peaks that fall outside gene coordinates (whole gene body, not just the promoter regions). Hint: have a look at what we did here and here.
@@ -144,15 +158,23 @@ head annotation/gencode.v24.protein.coding.gene.body.bed
 cut -f-2 analyses/bigBedATAC_peaks.txt |while read filename tissue; do    bedtools intersect -a annotation/gencode.v24.protein.coding.gene.body.bed -b data/bed.files/"$filename".bed -v |  cut -f7 |  sort -u > analyses/genes.with.peaks."$tissue".ATAC_outside.txt; done
 ``` 
 
-### 3.2.6. Number of peaks for SIGMOID COLON:    **4836** 
+### 3.2.6. Number of peaks for SIGMOID COLON:     
+
+`Result: 4836`
+
 ``` javascript
 wc -l genes.with.peaks.sigmoid_colon.ATAC_outside.txt
+
 ```			
 
 
-### 3.2.7.  Number of peaks for for STOMACH:     **4592** 
+### 3.2.7.  Number of peaks for for STOMACH: 
+
+`Result: 4592`
+     
 ``` javascript
 wc -l genes.with.peaks.stomach.ATAC_outside.txt
+
 ``` 
 		
 
