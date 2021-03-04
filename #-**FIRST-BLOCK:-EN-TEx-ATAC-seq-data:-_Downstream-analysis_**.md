@@ -1,5 +1,3 @@
-# **FIRST BLOCK: EN-TEx ATAC-seq data: _Downstream analysis_**
-
 ## 1. Move to folder ATAC-seq, and create folders to store bigBed data files and peaks analyses files. Make sure the files are organized in a consistent way as done for ChIP-seq. 
 
 
