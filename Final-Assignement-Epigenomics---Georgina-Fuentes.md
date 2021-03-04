@@ -93,7 +93,7 @@ ls
 
 ### 3.1.2. Number of genes for SIGMOID COLON: 
 
-`Result: 14273`
+* `Result: 14273`
  
 ``` javascript
 wc -l genes.with.peaks.sigmoid_colon.ATAC.txt		
@@ -104,7 +104,7 @@ wc -l genes.with.peaks.sigmoid_colon.ATAC.txt
 
 ### 3.1.3. Number of genes for STOMACH:   
    
-`Result: 14448`
+* `Result: 14448`
 
 ``` javascript
 wc -l genes.with.peaks.stomach.ATAC.txt
@@ -113,7 +113,7 @@ wc -l genes.with.peaks.stomach.ATAC.txt
 
 ### 3.1.4. Number of genes marked in both:   
 
-`Result: 13436`
+* `Result: 13436`
 
 ``` javascript
 ./bin/selectRows.sh analyses/genes.with.peaks.stomach.ATAC.txt analyses/genes.with.peaks.sigmoid_colon.ATAC.txt |  cut -d "." -f1 > analyses/genes.marked.both.tissues.ATAC.txt
@@ -160,7 +160,7 @@ cut -f-2 analyses/bigBedATAC_peaks.txt |while read filename tissue; do    bedtoo
 
 ### 3.2.6. Number of peaks for SIGMOID COLON:     
 
-`Result: 4836`
+* `Result: 4836`
 
 ``` javascript
 wc -l genes.with.peaks.sigmoid_colon.ATAC_outside.txt
@@ -170,7 +170,7 @@ wc -l genes.with.peaks.sigmoid_colon.ATAC_outside.txt
 
 ### 3.2.7.  Number of peaks for for STOMACH: 
 
-`Result: 4592`
+* `Result: 4592`
      
 ``` javascript
 wc -l genes.with.peaks.stomach.ATAC_outside.txt
